@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Kwang-Hun Lee · Water Resources Engineer</title>
-<meta name="description" content="Kwang-Hun Lee — Postdoctoral researcher at the POSTECH Environmental Research Institute. Reservoir monitoring, USV/UAV/Sentinel-2 remote sensing, and explainable AI for water resources." />
+<meta name="description" content="Kwang-Hun Lee — Postdoctoral researcher at the POSTECH Environmental Research Institute. Reservoir monitoring, USV/UAV/Sentinel-2 remote sensing, crop-sensitive drought monitoring, and explainable AI for water resources." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
@@ -90,7 +90,8 @@
       <h2>Korea Daily scEDI Drought Monitor</h2>
       <p>
         Browse daily Korea-wide scEDI maps (precipitation, VDD, AWRI, DEM contours)
-        updated from ASOS observations. Open the public monitor →
+        updated from ASOS observations. The monitor supports ongoing
+        crop-sensitive drought research. Open the public monitor →
       </p>
     </div>
     <div class="drought-banner-cta">
@@ -132,6 +133,12 @@
         scattered sensors into a coherent picture of water and nutrient cycling
         from a single waterbody to the whole country, and ultimately, the globe.
       </p>
+      <p>
+        I am also developing a <strong>crop-sensitive drought monitoring</strong>
+        framework that connects daily <strong>scEDI</strong> maps to crop calendars
+        and growing-degree-day phenology, so drought risk can be read in the windows
+        when crops need water most.
+      </p>
     </div>
     <aside class="about-card">
       <h3>At a glance</h3>
@@ -164,7 +171,7 @@
   <div class="section-head">
     <span class="section-num">02</span>
     <h2>Research</h2>
-    <p class="section-tag">A thesis built on four chapters, bridging the resolution–coverage gap.</p>
+    <p class="section-tag">Four thesis chapters, plus ongoing crop-sensitive drought monitoring.</p>
   </div>
 
   <div class="research-spine">
@@ -175,6 +182,8 @@
       characterise the coupled dynamics of water quantity and quality across spatial scales,
       from individual reservoirs to global networks.
       Four chapters tackle that question from complementary angles.
+      Since starting my postdoc, I have been extending this monitoring work to
+      <em>crop-sensitive drought</em>, linking daily scEDI maps to growth-stage water demand.
     </p>
   </div>
 
@@ -258,7 +267,7 @@
         <li>hMEML · RF · DNN · CNN</li><li>XAI / permutation importance</li>
       </ul>
       <p class="chapter-cite">
-        Lee &amp; Kam, <em>Sentinel-2 reservoir fusion</em> (in prep.)
+        Lee &amp; Kam, <em>Water Research</em> (in review)
       </p>
     </div>
   </article>
@@ -284,6 +293,44 @@
         <li>Cross-scale integration</li><li>SWOT &amp; Sentinel-2</li>
         <li>Global inland water</li>
       </ul>
+    </div>
+  </article>
+
+  <!-- Current research: crop-sensitive drought -->
+  <article class="chapter-row">
+    <div class="chapter-media">
+      <img src="images/fig_crop_water_calendar_kr.png" alt="Literature-based crop calendar of growth stages and water-critical periods for major Korean crops" />
+      <p class="chapter-caption">Literature-based crop calendar for major Korean crops. White boxes show growth stages; solid black boxes mark water-critical periods; dotted outlines indicate periods with less certain evidence; light gray bands highlight July–August peak demand.</p>
+    </div>
+    <div class="chapter-body">
+      <div class="chapter-tag chapter-tag-5">Current · Crop drought</div>
+      <h3>Crop-sensitive drought monitoring</h3>
+      <p>
+        A long-term meteorological drought index does not automatically describe
+        risk in the weeks when a crop needs water most. I am building a
+        <strong>crop-sensitive drought monitoring</strong> framework that
+        connects daily, nationally mapped
+        <strong>self-calibrating Effective Drought Index (scEDI)</strong>
+        to crop calendars, water-critical growth stages, and
+        <strong>growing-degree-day (GDD)</strong> phenology.
+      </p>
+      <p>
+        The work starts from a literature synthesis of water demand and GDD
+        windows for major crops in Korea and the United States, then uses
+        <strong>KMA ASOS</strong> precipitation to update Korea-wide scEDI maps
+        every day. Ongoing analyses overlay those maps with growth-stage windows
+        &mdash; currently with maize as a case study &mdash; to compare
+        long-term drought signals with shorter, phenology-timed ones.
+        The daily maps are openly available.
+      </p>
+      <ul class="tag-list">
+        <li>scEDI</li><li>Crop calendar</li>
+        <li>GDD / phenology</li><li>Daily monitoring</li>
+      </ul>
+      <p class="chapter-cite">
+        Daily Korea scEDI maps &rarr; <a href="drought/">kwang-hunlee.github.io/drought</a><br/>
+        Lee &amp; Kam, <em>Atmosphere</em> (2026)
+      </p>
     </div>
   </article>
 
@@ -319,7 +366,7 @@
 
   <div class="pub-panel" id="pub-journal">
     <div class="pub-group">
-      <h3 class="pub-group-title"><span>First author</span> <span class="pub-count">4</span></h3>
+      <h3 class="pub-group-title"><span>First author</span> <span class="pub-count">5</span></h3>
       <ol class="pub-list">
         <li>
           <span class="pub-year">2026</span>
@@ -336,8 +383,17 @@
             <p class="pub-title"><strong>Lee, K. H.</strong>, Han, S., Oh, H., &amp; Kam, J.
               High-resolution reservoir monitoring using uncrewed surface vehicles:
               Spatiotemporal dynamics of nitrate loads and drought impacts.</p>
-            <p class="pub-venue"><em>ACS ES&amp;T Water</em>.</p>
+            <p class="pub-venue"><em>ACS ES&amp;T Water</em>, 6(11), 7160–7174.</p>
             <a class="pub-link" href="https://doi.org/10.1021/acsestwater.6c00494" target="_blank" rel="noopener">DOI ↗</a>
+          </div>
+        </li>
+        <li>
+          <span class="pub-year">2026</span>
+          <div class="pub-body">
+            <p class="pub-title"><strong>Lee, K. H.</strong>, &amp; Kam, J.
+              Meteorological drought propagation and recovery: A case study of Gangneung in 2025.</p>
+            <p class="pub-venue"><em>Atmosphere</em> (대기), 36(3), 201–215.</p>
+            <a class="pub-link" href="https://doi.org/10.14191/Atmos.2026.36.3.201" target="_blank" rel="noopener">DOI ↗</a>
           </div>
         </li>
         <li>
@@ -403,7 +459,7 @@
       <span class="pub-year">In&nbsp;review</span>
       <div class="pub-body">
         <p class="pub-title"><strong>Lee, K. H.</strong> &amp; Kam, J.
-          Sentinel-2 / USV / UAV integrated reservoir turbidity monitoring.</p>
+          Transferability of Sentinel-2-Derived Turbidity and fDOM across Agricultural Reservoirs in South Korea Using Uncrewed Surveys.</p>
         <p class="pub-venue"><em>Water Research</em> (under review).</p>
       </div>
     </li>
@@ -469,6 +525,14 @@
     </li>
     <li>
       <span class="news-date">2026.09</span>
+      <p>Lead-author paper published in <em>Atmosphere</em> — meteorological drought propagation and recovery during the 2025 Gangneung drought.</p>
+    </li>
+    <li>
+      <span class="news-date">2026.09</span>
+      <p>Opened a daily <a href="drought/">Korea scEDI drought monitor</a> and began a crop-sensitive monitoring analysis that links scEDI to growth-stage water demand.</p>
+    </li>
+    <li>
+      <span class="news-date">2026.09</span>
       <p>Started as a <strong>postdoctoral researcher</strong> at the POSTECH Environmental Research Institute.</p>
     </li>
     <li>
@@ -477,7 +541,7 @@
     </li>
     <li>
       <span class="news-date">2026</span>
-      <p>Sentinel-2 / USV / UAV reservoir turbidity monitoring manuscript submitted to <em>Water Research</em> — now under review.</p>
+      <p>Sentinel-2 turbidity and fDOM transferability manuscript submitted to <em>Water Research</em> — now under review.</p>
     </li>
     <li>
       <span class="news-date">2026</span>
@@ -511,7 +575,7 @@
   <div class="cv-card">
     <div>
       <h3>Full CV (PDF)</h3>
-      <p>Education, publications, awards, patents, and technical skills — updated May 2026.</p>
+      <p>Education, publications, awards, patents, and technical skills — updated December 2026.</p>
     </div>
     <a href="files/CV_Kwang-Hun_Lee.pdf" target="_blank" class="btn btn-primary">Download CV ↓</a>
   </div>
@@ -522,7 +586,7 @@
   <div class="section-head">
     <span class="section-num">07</span>
     <h2>Get in touch</h2>
-    <p class="section-tag">Always open to collaborations on reservoir monitoring, remote sensing, and water-quality AI.</p>
+    <p class="section-tag">Always open to collaborations on reservoir monitoring, drought, remote sensing, and water-quality AI.</p>
   </div>
 
   <div class="profile-links">

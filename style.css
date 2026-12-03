@@ -396,6 +396,7 @@ button{ font-family:inherit; cursor:pointer; }
 .chapter-tag-2{ color:#fb7185; }
 .chapter-tag-3{ color:var(--accent-2); }
 .chapter-tag-4{ color:#a78bfa; }
+.chapter-tag-5{ color:#fb923c; }
 
 .chapter-body h3{
   font-size:28px; line-height:1.2;
@@ -418,6 +419,8 @@ button{ font-family:inherit; cursor:pointer; }
   padding-top:14px; margin-top:18px !important;
 }
 .chapter-cite em{ color:#a4b1c4; }
+.chapter-cite a{ color:var(--accent-2); font-weight:600; }
+.chapter-cite a:hover{ text-decoration:underline; }
 
 .tag-list{
   list-style:none; padding:0; margin:0 0 18px;
@@ -612,6 +615,9 @@ button{ font-family:inherit; cursor:pointer; }
   font-family:'JetBrains Mono', ui-monospace, monospace;
   font-size:13px; font-weight:600; color:var(--accent);
 }
+.news-list a{ color:var(--accent); font-weight:600; }
+.news-list a:hover{ text-decoration:underline; }
+
 .news-list p{ margin:0; font-size:15px; color:var(--ink); line-height:1.55; }
 .news-list strong{ color:var(--ink); }
 @media (max-width:680px){
