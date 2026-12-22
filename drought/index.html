@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Korea Daily scEDI Drought Monitor · Kwang-Hun Lee</title>
-<meta name="description" content="Daily South Korea drought maps from the self-calibrating Effective Drought Index (scEDI) — PREC/VDD/AWRI panels, DEM contours, and province-level summaries." />
+<meta name="description" content="Daily South Korea drought maps from the self-calibrating effective drought index (scEDI). The maps include PREC, VDD, and AWRI panels, DEM contours, and province-level summaries." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
@@ -41,16 +41,17 @@
       <p class="eyebrow">Open data · Daily update</p>
       <h1>Korea Daily <span class="accent">scEDI</span> Drought Monitor</h1>
       <p class="drought-blurb">
-        Daily drought maps for South Korea based on the
-        <strong>self-calibrating Effective Drought Index (scEDI)</strong>
+        This page provides daily drought maps for South Korea based on the
+        <strong>self-calibrating effective drought index (scEDI)</strong>
         (Park et al., 2022). Unlike the original EDI, scEDI uses a rolling
-        30-year window for effective-precipitation climatology so drought
-        intensity remains comparable across wet and dry periods.
+        30-year window for the effective-precipitation climatology.
+        Drought intensity therefore remains comparable across wet and dry periods.
       </p>
       <p class="drought-blurb">
-        KMA ASOS station precipitation is converted to scEDI and mapped as
-        PREC / VDD / AWRI summary panels, DEM-backed contour maps, and
-        province-level choropleths. Select a date below to display the corresponding maps.
+        Precipitation observed at KMA ASOS stations is converted to scEDI.
+        The resulting values are mapped as PREC, VDD, and AWRI summary panels,
+        contour maps over a digital elevation model (DEM), and province-level choropleths.
+        Select a date below to display the maps for that day.
       </p>
     </div>
   </section>
@@ -67,7 +68,7 @@
     <article class="gallery-card" id="card-2x2">
       <div class="gallery-head">
         <h2>scEDI · PREC / VDD / AWRI (2×2)</h2>
-        <span class="meta" id="meta-2x2">—</span>
+        <span class="meta" id="meta-2x2"></span>
       </div>
       <div class="gallery-body">
         <img id="img-2x2" alt="scEDI PREC VDD AWRI 2x2 panel" />
@@ -77,7 +78,7 @@
     <article class="gallery-card" id="card-contour">
       <div class="gallery-head">
         <h2>scEDI contour on DEM</h2>
-        <span class="meta" id="meta-contour">—</span>
+        <span class="meta" id="meta-contour"></span>
       </div>
       <div class="gallery-body">
         <img id="img-contour" alt="scEDI contour map on DEM" />
@@ -87,7 +88,7 @@
     <article class="gallery-card" id="card-province">
       <div class="gallery-head">
         <h2>Province scEDI map</h2>
-        <span class="meta" id="meta-province">—</span>
+        <span class="meta" id="meta-province"></span>
       </div>
       <div class="gallery-body">
         <img id="img-province" alt="Province-level scEDI map" />

@@ -374,6 +374,8 @@ button{ font-family:inherit; cursor:pointer; }
   border-radius:var(--radius-sm);
   background:#fff;
 }
+/* new-section figures use the full column width */
+.chapter-media img.fig-wide{ max-height:none; }
 .chapter-caption{
   margin:14px 4px 0;
   font-size:13px; line-height:1.55;
@@ -470,6 +472,7 @@ button{ font-family:inherit; cursor:pointer; }
   .chapter-row.reverse .chapter-media{ order:0; }
   .chapter-body h3{ font-size:24px; }
   .chapter-media img{ max-height:280px; }
+  .chapter-media img.fig-wide{ max-height:none; }
   .side-thread{ flex-direction:column; padding:22px; }
 }
 
